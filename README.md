@@ -141,7 +141,7 @@ Through this project, I learned how to:
 
 ## 👨‍💻 Author
 
-**Vishal**
+**Vishal S S**
 
 Python Programming | Computer Science & AI/ML Student
 
